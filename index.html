@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Attendance</title>
+  <meta name="description" content="Offline attendance for TAs: scan student ID QR codes with no internet.">
+  <meta name="theme-color" content="#1f5fad">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Attendance">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app"><p style="padding:24px">Loading…</p></div>
+  <noscript>This app needs JavaScript.</noscript>
+  <script src="vendor/xlsx.full.min.js"></script>
+  <script src="vendor/jsQR.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
